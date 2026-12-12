@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f4f6f8;color:#1d2433}
+main{max-width:720px;margin:0 auto;padding:12px 16px 40px}h1{font-size:1.35rem;margin:.6em 0 .2em}h2{font-size:1.05rem;margin:0 0 .6em}h3{font-size:.95rem}
+.sub{margin:0 0 12px;color:#455}.card{background:#fff;border-radius:10px;padding:14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.badge{display:inline-block;font-size:.7rem;background:#fff3cd;color:#664d03;border:1px solid #ffe69c;border-radius:999px;padding:0 8px;vertical-align:middle;font-weight:400}
+label{display:block;margin:.6em 0;font-size:.9rem}label input[type=number],label select{display:block;width:100%;margin-top:4px;padding:8px;font-size:16px;border:1px solid #bbc;border-radius:6px}
+label.chk{display:flex;gap:8px;align-items:flex-start}label.chk input{margin-top:5px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}button{padding:10px 14px;font-size:15px;border:0;border-radius:8px;background:#1f5fbf;color:#fff}button#resetBtn{background:#6b7280}
+table{width:100%;border-collapse:collapse;font-size:.9rem}td{padding:6px 4px;border-bottom:1px solid #eee}td:last-child{text-align:right;font-variant-numeric:tabular-nums;word-break:break-all}
+.pill{display:inline-block;margin:2px 4px 2px 0;padding:3px 10px;border-radius:999px;font-size:.82rem;font-weight:600}.ok{background:#d1e7dd;color:#0f5132}.ng{background:#f8d7da;color:#842029}.warn{background:#fff3cd;color:#664d03}
+.alert{margin:8px 0;padding:8px 10px;border-left:4px solid #dc3545;background:#fff5f5;font-size:.88rem}.alert.w{border-color:#f0ad4e;background:#fffaf0}
+.wf{display:flex;align-items:center;gap:6px;margin:4px 0;font-size:.85rem}.wf .lab{width:4.5em;flex:none}.bar{height:16px;background:#e5e7eb;border-radius:4px;flex:1;position:relative;overflow:hidden}.bar i{display:block;height:100%;background:#1f5fbf}.bar i.x{background:#dc3545}.wf .v{flex:none;width:7.5em;text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:.82rem;color:#445}ol{padding-left:1.3em;font-size:.88rem}

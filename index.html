@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FX・先物 3年繰越控除＆扶養・住民税20万円トラップ チェッカー</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>FX・先物 確定申告チェッカー</h1>
+<p class="sub">3年繰越控除（FIFO）・住民税20万円・扶養外れトラップを一括判定 <span class="badge">参考目安（2026年12月時点）</span></p>
+
+<section class="card"><h2>1. 属性・申告前提 <span class="badge">参考目安（2026年12月時点）</span></h2>
+<label>雇用区分<select id="employment"><option value="salary1">給与1か所（年収2,000万円以下）</option><option value="salary2">給与2か所以上</option><option value="dependent">被扶養者（学生・パート等）</option><option value="self">自営業・その他</option></select></label>
+<label>給与収入（円）<input id="salary" type="number" inputmode="numeric" min="0" step="1"></label>
+<label>その他の所得（給与以外・円）<input id="other_non_salary" type="number" inputmode="numeric" step="1"></label>
+<label class="chk"><input id="refund_filing" type="checkbox"> 医療費控除・ふるさと納税等の還付申告をする予定</label>
+<label class="chk"><input id="is_tax_dependent" type="checkbox"> 親・配偶者の税法上の扶養に入っている</label>
+<label class="chk"><input id="kokuho" type="checkbox"> 国民健康保険に加入している</label>
+</section>
+
+<section class="card"><h2>2. 今年のFX・先物損益と過去3年の繰越損失 <span class="badge">参考目安（2026年12月時点）</span></h2>
+<label>国内FX 売買損益＋スワップ（円・損失はマイナス）<input id="fx_gross_profit" type="number" inputmode="numeric" step="1"></label>
+<label>必要経費（円）<input id="fx_expenses" type="number" inputmode="numeric" min="0" step="1"></label>
+<label>他の先物取引の損益（円）<input id="other_futures_net" type="number" inputmode="numeric" step="1"></label>
+<label>海外FX（無登録業者）損益（円・警告用）<input id="overseas_fx" type="number" inputmode="numeric" step="1"></label>
+<label>3年前の繰越損失残高（円）<input id="loss_y3" type="number" inputmode="numeric" min="0" step="1"></label>
+<label>2年前の繰越損失残高（円）<input id="loss_y2" type="number" inputmode="numeric" min="0" step="1"></label>
+<label>1年前の繰越損失残高（円）<input id="loss_y1" type="number" inputmode="numeric" min="0" step="1"></label>
+<label class="chk"><input id="continuous_filing" type="checkbox" checked> 損失を出した年から毎年連続して確定申告（付表添付）している</label>
+<div class="btns"><button id="presetBtn" type="button">例を入れる</button><button id="resetBtn" type="button">リセット</button><button id="copyBtn" type="button">結果をコピー</button></div>
+</section>
+
+<section class="card" id="result" aria-live="polite"><h2>3. 判定結果 <span class="badge">参考目安（2026年12月時点）</span></h2>
+<div id="badges"></div>
+<table><tbody id="rows"></tbody></table>
+<div id="warnings"></div>
+</section>
+
+<section class="card"><h2>4. 3年FIFO消化ウォーターフォール</h2>
+<div id="waterfall"></div>
+<h3>必要書類</h3><ul><li>先物取引に係る雑所得等の金額の計算明細書</li><li>申告書付表（先物取引に係る繰越損失用）</li></ul>
+</section>
+
+<section class="card"><h2>5つのトラップ</h2><ol id="traps"></ol></section>
+
+<p class="note">解説は <a href="https://note.com/wotaby" target="_blank" rel="noopener">note（wotaby）</a>。書籍探しは <a href="https://www.amazon.co.jp/s?k=FX+%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A+%E7%AF%80%E7%A8%8E&amp;tag=henachokoo09-22" target="_blank" rel="noopener sponsored">Amazonで確定申告・節税の本を探す</a>（アソシエイト）。</p>
+<p class="note">免責: 本ツールの試算結果は<strong>参考目安（2026年12月時点）</strong>であり、最終的な申告要否・税額・扶養判定は所轄税務署・市区町村・税理士にご確認ください。入力値はこの端末のブラウザ内にのみ保存され、外部へ送信されません。</p>
+</main>
+<script src="calc.js"></script><script src="app.js"></script></body></html>
